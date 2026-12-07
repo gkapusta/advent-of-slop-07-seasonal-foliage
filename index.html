@@ -3,11 +3,17 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>My Advent of AI Slop entry</title>
-    <meta name="description" content="Made for Advent of AI Slop, December 2026." />
+    <title>Frost Ferns</title>
+    <meta
+      name="description"
+      content="The only foliage that grows in December: frost ferns spreading over a cold window in Warszawa. Breathe on the glass to melt them and see what is across the street."
+    />
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="My Advent of AI Slop entry" />
-    <meta property="og:description" content="Made for Advent of AI Slop, December 2026." />
+    <meta property="og:title" content="Frost Ferns" />
+    <meta
+      property="og:description"
+      content="The only foliage that grows in December: frost ferns spreading over a cold window in Warszawa. Breathe on the glass to melt them and see what is across the street."
+    />
     <meta property="og:url" content="%VITE_SITE_URL%/" />
     <meta property="og:image" content="%VITE_SITE_URL%/preview.png" />
     <meta name="twitter:card" content="summary_large_image" />
@@ -16,7 +22,17 @@
   </head>
   <body>
     <!-- day: the day of December this was made for, 1 to 24. name: the title of that day. -->
-    <advent-badge day="1" name="Living fishtank"></advent-badge>
-    <main id="app"></main>
+    <advent-badge day="7" name="Seasonal foliage"></advent-badge>
+    <main id="app">
+      <canvas id="pane" role="img" aria-label="A window at night. Frost ferns grow across the glass."></canvas>
+      <div id="note">
+        <h1>Frost ferns</h1>
+        <p>The only foliage that grows in December. <span id="hint">Press and hold to breathe on the glass.</span></p>
+      </div>
+      <div id="tools">
+        <button id="sound" type="button" aria-pressed="false">Sound: off</button>
+        <button id="again" type="button">Start over</button>
+      </div>
+    </main>
   </body>
 </html>
